@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://yongsanprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:8154da9216518e20d19502df68fbb90883be108e2d86fdaf9def5173be4cc3b1:zUJ7VI/RR32PAvbFe+atBQ==
